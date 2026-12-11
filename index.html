@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Rabbit Hole — I AM, the Anonymous Marketer</title>
+<meta name="description" content="Layer after layer. The stuff they called crazy — until the documents came out. Every layer: a full video investigation, a dossier of receipts, and a collector card. Layer 01 is free.">
+<meta property="og:title" content="The Rabbit Hole — Layer 01 is FREE">
+<meta property="og:description" content="Get in before the descent gets deeper — and pricier.">
+<meta property="og:image" content="https://mrrecoveryrich.github.io/the-rabbit-hole/assets/hero.jpg">
+<meta property="og:type" content="website">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:#050508;color:#e8e4da;font-family:Georgia,'Times New Roman',serif;line-height:1.6;overflow-x:hidden}
+  h1,h2,h3,.kicker,.cta,.price{font-family:'Arial Black',Arial,Helvetica,sans-serif;letter-spacing:.02em}
+  a{color:inherit}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  /* HERO */
+  .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;background:#050508}
+  .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;opacity:.55}
+  .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,8,.35) 0%,rgba(5,5,8,.1) 40%,rgba(5,5,8,.92) 82%,#050508 100%)}
+  .hero .inner{position:relative;width:100%;padding:0 20px 56px;text-align:center}
+  .kicker{font-size:13px;letter-spacing:.45em;color:#ff2fb3;text-shadow:0 0 18px rgba(255,47,179,.8);text-transform:uppercase}
+  .hero h1{font-size:clamp(44px,11vw,96px);line-height:1.02;text-transform:uppercase;color:#fff;text-shadow:0 0 34px rgba(0,229,255,.45),0 0 90px rgba(255,47,179,.35);margin:14px 0 10px}
+  .hero .sub{font-size:clamp(17px,4.4vw,22px);color:#d8d2c4;max-width:620px;margin:0 auto 8px}
+  .hero .locked{font-style:italic;color:#00e5ff;font-size:clamp(16px,4vw,20px);margin:10px 0 26px;text-shadow:0 0 16px rgba(0,229,255,.6)}
+  .cta{display:inline-block;padding:16px 34px;border-radius:999px;text-decoration:none;font-size:16px;text-transform:uppercase;transition:transform .15s ease,box-shadow .15s ease}
+  .cta:hover{transform:translateY(-2px)}
+  .cta-free{background:linear-gradient(90deg,#ff2fb3,#00b8d9);color:#fff;box-shadow:0 0 28px rgba(255,47,179,.55)}
+  .hero .note{margin-top:16px;font-size:14px;color:#9a9484}
+  /* SECTIONS */
+  section.layer{padding:72px 0 64px;position:relative}
+  section.layer::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad)}
+  .l1{--a:#ff2fb3;--b:#00e5ff;--grad:linear-gradient(90deg,#ff2fb3,#00e5ff)}
+  .l2{--a:#ff7a00;--b:#9b30ff;--grad:linear-gradient(90deg,#ff7a00,#9b30ff)}
+  .l3{--a:#a6ff00;--b:#00c9a7;--grad:linear-gradient(90deg,#a6ff00,#00c9a7)}
+  .l4{--a:#ff1e2d;--b:#ffb400;--grad:linear-gradient(90deg,#ff1e2d,#ffb400)}
+  .kirk{--a:#c40000;--b:#e8e0cc;--grad:linear-gradient(90deg,#c40000,#e8e0cc)}
+  .layer .num{font-size:13px;letter-spacing:.45em;text-transform:uppercase;color:var(--a)}
+  .layer h2{font-size:clamp(32px,8vw,54px);text-transform:uppercase;color:#fff;line-height:1.08;margin:8px 0 14px;text-shadow:0 0 26px color-mix(in srgb,var(--a) 55%,transparent)}
+  .layer p{font-size:18px;color:#cfc9b8;margin-bottom:14px;max-width:680px}
+  .layer p strong{color:#fff}
+  .cover{width:100%;border-radius:14px;border:1px solid color-mix(in srgb,var(--a) 45%,transparent);box-shadow:0 0 34px color-mix(in srgb,var(--a) 28%,transparent);margin:20px 0;display:block}
+  .vidbox{max-width:400px;margin:24px auto}
+  .vidbox video{width:100%;border-radius:14px;border:1px solid color-mix(in srgb,var(--a) 50%,transparent);box-shadow:0 0 34px color-mix(in srgb,var(--a) 30%,transparent);background:#000;display:block}
+  .vidcap{text-align:center;font-size:13px;letter-spacing:.25em;text-transform:uppercase;color:#9a9484;margin-top:10px}
+  .get{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+  .get span{border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:999px;padding:7px 16px;font-size:14px;color:#e8e4da;background:rgba(255,255,255,.03)}
+  .buyrow{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:8px}
+  .price{font-size:34px;color:#fff}
+  .price small{display:block;font-size:12px;letter-spacing:.3em;color:#9a9484;text-transform:uppercase}
+  .cta-layer{background:var(--grad);color:#0a0a0f;box-shadow:0 0 24px color-mix(in srgb,var(--a) 45%,transparent)}
+  .cta-kirk{background:linear-gradient(90deg,#c40000,#7a0000);color:#f2ead8;box-shadow:0 0 24px rgba(196,0,0,.5)}
+  .shot{text-align:center;font-family:'Arial Black',Arial,sans-serif;font-size:14px;letter-spacing:.12em;color:#fff;margin:34px 0 0;text-transform:uppercase}
+  /* CARRIERS */
+  .carriers{padding:72px 0;background:linear-gradient(180deg,#050508,#0b0714 30%,#0b0714 70%,#050508);text-align:center}
+  .carriers .num{font-size:13px;letter-spacing:.45em;text-transform:uppercase;color:#00e5ff}
+  .carriers h2{font-size:clamp(30px,7.5vw,48px);text-transform:uppercase;color:#fff;margin:8px 0 14px}
+  .carriers p{font-size:18px;color:#cfc9b8;max-width:640px;margin:0 auto 14px}
+  .carriers .big{font-family:'Arial Black',Arial,sans-serif;font-size:clamp(52px,14vw,88px);color:#ff2fb3;text-shadow:0 0 34px rgba(255,47,179,.6);line-height:1.1}
+  /* FOOTER */
+  footer{padding:56px 0 72px;text-align:center;border-top:1px solid #221d33}
+  footer .brand{font-family:'Arial Black',Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#fff;font-size:15px}
+  footer nav{margin:20px 0;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  footer nav a{text-decoration:none;border:1px solid #3a3355;border-radius:999px;padding:10px 22px;font-size:15px;color:#e8e4da}
+  footer nav a:hover{border-color:#ff2fb3}
+  footer .fine{font-size:13px;color:#7d7767;max-width:560px;margin:0 auto}
+  @media(min-width:760px){.vidbox{max-width:360px}.layer p{font-size:19px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="bg" src="assets/hero.jpg" alt="The descent — strata of the rabbit hole lit in neon">
+  <div class="shade"></div>
+  <div class="inner">
+    <div class="kicker">I AM · The Anonymous Marketer</div>
+    <h1>The Rabbit Hole</h1>
+    <p class="sub">Layer after layer. The stuff they called crazy — until the documents came out.</p>
+    <p class="locked">Get in before the descent gets deeper — and pricier.</p>
+    <a class="cta cta-free" href="https://whop.com/the-rabbit-hole-0cd8/">Layer 01 is FREE</a>
+    <p class="note">Every layer: a full video investigation, a dossier of receipts you can check yourself, and a collector card.</p>
+  </div>
+</header>
+
+<section class="layer l1">
+  <div class="wrap">
+    <div class="num">Layer 01 · Free</div>
+    <h2>The Door</h2>
+    <p>Everything you see is scripted. The leaders, the wars, the breaking news — released scene by scene, like a play. This is where the descent starts, and it costs nothing. <strong>Watch the whole thing right here.</strong></p>
+    <div class="vidbox">
+      <video controls preload="none" poster="assets/layer-01-cover.jpg" playsinline>
+        <source src="assets/layer-01-full.mp4" type="video/mp4">
+      </video>
+      <div class="vidcap">Layer 01 — full video · free</div>
+    </div>
+    <div class="get"><span>Full video</span><span>Dossier of receipts</span><span>Collector card</span></div>
+    <div class="buyrow">
+      <div class="price">FREE<small>no card needed</small></div>
+      <a class="cta cta-layer" href="https://whop.com/the-rabbit-hole-0cd8/">Claim Layer 01</a>
+    </div>
+  </div>
+</section>
+
+<section class="layer l2">
+  <div class="wrap">
+    <div class="num">Layer 02</div>
+    <h2>Follow The Money</h2>
+    <img class="cover" src="assets/layer-02-cover.jpg" alt="Layer 02 — Follow The Money cover art">
+    <p>"Absolute control. And the technology to enforce it." That's not me talking. That's Agustín Carstens, the man who runs the central bank for central banks, on camera, describing digital money.</p>
+    <p>In Shenzhen, fifty thousand people got 200 digital yuan with an expiration date — spend it by October 18th or it disappears. <strong>Money with an expiration date. Not proposed. Deployed.</strong> 146 countries are building this now. The dossier has the names, the dates, and the documents.</p>
+    <div class="vidbox">
+      <video controls preload="none" poster="assets/clip-layer-02-cover.jpg" playsinline>
+        <source src="assets/clip-layer-02.mp4" type="video/mp4">
+      </video>
+      <div class="vidcap">Layer 02 — trailer</div>
+    </div>
+    <div class="get"><span>Full video investigation</span><span>Dossier of receipts</span><span>Collector card</span></div>
+    <div class="buyrow">
+      <div class="price">$3<small>one time · yours</small></div>
+      <a class="cta cta-layer" href="https://whop.com/the-rabbit-hole-0cd8/">Descend to Layer 02</a>
+    </div>
+    <p class="shot">📸 Screenshot this for offline use — NOW</p>
+  </div>
+</section>
+
+<section class="layer l3">
+  <div class="wrap">
+    <div class="num">Layer 03</div>
+    <h2>The Watchers</h2>
+    <img class="cover" src="assets/layer-03-cover.jpg" alt="Layer 03 — The Watchers cover art">
+    <p>Flock cameras reading plates in thousands of towns. Digital ID rolling out state by state. And Microsoft filed a patent — <strong>WO2020060606</strong> — to pay you cryptocurrency for your body activity: brain waves, body heat, pulse. Their example is watching an ad. Their word for it: "unconsciously."</p>
+    <p>It's a real filing. You can look it up yourself. The dossier shows you how — and what else is already switched on.</p>
+    <div class="vidbox">
+      <video controls preload="none" poster="assets/clip-layer-03-cover.jpg" playsinline>
+        <source src="assets/clip-layer-03.mp4" type="video/mp4">
+      </video>
+      <div class="vidcap">Layer 03 — trailer</div>
+    </div>
+    <div class="get"><span>Full video investigation</span><span>Dossier of receipts</span><span>Collector card</span></div>
+    <div class="buyrow">
+      <div class="price">$3<small>one time · yours</small></div>
+      <a class="cta cta-layer" href="https://whop.com/the-rabbit-hole-0cd8/">Descend to Layer 03</a>
+    </div>
+    <p class="shot">📸 Screenshot this for offline use — NOW</p>
+  </div>
+</section>
+
+<section class="layer l4">
+  <div class="wrap">
+    <div class="num">Layer 04</div>
+    <h2>The Great Distraction</h2>
+    <img class="cover" src="assets/layer-04-cover.jpg" alt="Layer 04 — The Great Distraction cover art">
+    <p>While you were watching the show, the real moves happened off camera. Operation Northwoods was signed. MKULTRA ran for twenty years. Epstein's flight logs carry presidents and a prince — then the FBI says there's no client list, after the Attorney General said it was on her desk.</p>
+    <p><strong>The file ends with a shrug.</strong> This layer is about why — and what the distraction is covering.</p>
+    <div class="vidbox">
+      <video controls preload="none" poster="assets/clip-layer-04-cover.jpg" playsinline>
+        <source src="assets/clip-layer-04.mp4" type="video/mp4">
+      </video>
+      <div class="vidcap">Layer 04 — trailer</div>
+    </div>
+    <div class="get"><span>Full video investigation</span><span>Dossier of receipts</span><span>Collector card</span></div>
+    <div class="buyrow">
+      <div class="price">$3<small>one time · yours</small></div>
+      <a class="cta cta-layer" href="https://whop.com/the-rabbit-hole-0cd8/">Descend to Layer 04</a>
+    </div>
+    <p class="shot">📸 Screenshot this for offline use — NOW</p>
+  </div>
+</section>
+
+<section class="layer kirk">
+  <div class="wrap">
+    <div class="num">Coming to the descent</div>
+    <h2>48 Hours Later</h2>
+    <p>Two days before Charlie Kirk was killed, he sent a message to a group chat: "Just lost another huge Jewish donor. Two million a year, because we won't cancel Tucker." Then: "Leaving me no choice but to leave the pro Israel cause."</p>
+    <p>Forty-eight hours later, he was dead on a stage in Utah. The investigator who asked about a foreign connection was told to stop. The autopsy is sealed. <strong>This investigation is coming to the descent.</strong></p>
+    <div class="vidbox">
+      <video controls preload="none" poster="assets/kirk-cover.jpg" playsinline>
+        <source src="assets/clip-charlie-kirk.mp4" type="video/mp4">
+      </video>
+      <div class="vidcap">Trailer — full investigation coming</div>
+    </div>
+    <div class="buyrow">
+      <a class="cta cta-kirk" href="https://www.instagram.com/iam.anonymousmarketer/">Follow for the drop</a>
+    </div>
+    <p class="shot">📸 Screenshot this for offline use — NOW</p>
+  </div>
+</section>
+
+<section class="carriers">
+  <div class="wrap">
+    <div class="num">Carriers</div>
+    <h2>Share it. Get paid.</h2>
+    <div class="big">40%</div>
+    <p>Every sale your link brings in pays you 40% — $1.20 on every $3 layer, every time, automatically. You don't need a following. You need people who are tired of being lied to.</p>
+    <p>Deeper layers are coming, and the price of the full descent rises as they land. Carriers who get in early ride the whole way down.</p>
+    <a class="cta cta-free" href="https://whop.com/the-rabbit-hole-0cd8/affiliates/">Become a carrier</a>
+    <p class="shot">📸 Screenshot this for offline use — NOW</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">I AM · The Rabbit Hole</div>
+    <nav>
+      <a href="https://whop.com/the-rabbit-hole-0cd8/">Enter on Whop</a>
+      <a href="https://www.instagram.com/iam.anonymousmarketer/">Instagram</a>
+      <a href="https://whop.com/the-rabbit-hole-0cd8/affiliates/">Carriers — 40%</a>
+    </nav>
+    <p class="shot">📸 Screenshot this for offline use — NOW</p>
+    <p class="fine" style="margin-top:22px">The rabbit is always one layer ahead of you. Layer 01 is free. Every deeper layer is $3 — video, dossier, collector card. Get in before the descent gets deeper — and pricier.</p>
+  </div>
+</footer>
+
+</body>
+</html>
